@@ -1,0 +1,7 @@
+# Cache do Python
+__pycache__/
+*.pyc
+
+# Arquivos gerados pelo programa
+.key
+.sig
